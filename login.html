@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta
+      name="description"
+      content="Inicio de sesión con los usuarios registrados en la base de datos."
+    />
+    <title>Iniciar sesión · Test</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="login-page">
+    <main class="login-shell">
+      <section class="card login-card" aria-labelledby="login-title">
+        <div class="login-brand">
+          <span class="brand-mark" aria-hidden="true">T</span>
+          <div>
+            <h1>Test · Usuarios</h1>
+            <p>Gestión de usuarios</p>
+          </div>
+        </div>
+
+        <div class="login-heading">
+          <h2 id="login-title">Iniciar sesión</h2>
+          <p>Usa un usuario registrado en la base de datos.</p>
+        </div>
+
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="username">Username</label>
+            <input
+              id="username"
+              name="username"
+              type="text"
+              placeholder="Ej. ana.torres"
+              autocomplete="username"
+              maxlength="60"
+              required
+              autofocus
+            />
+          </div>
+
+          <div class="field">
+            <label for="password">Contraseña</label>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              placeholder="Tu contraseña"
+              autocomplete="current-password"
+              maxlength="100"
+              required
+            />
+          </div>
+
+          <p class="form-error" id="login-error" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn-primary btn-block" id="login-submit">
+            <span class="btn-label">Entrar</span>
+          </button>
+        </form>
+
+        <p class="login-footer">
+          Las credenciales se validan contra la tabla <code>users</code>.
+        </p>
+      </section>
+    </main>
+
+    <noscript>
+      <p style="text-align: center; padding: 24px">
+        Activa JavaScript para iniciar sesión.
+      </p>
+    </noscript>
+
+    <script type="module" src="/js/login.js"></script>
+  </body>
+</html>
